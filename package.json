@@ -1,0 +1,9 @@
+{
+  "name": "research-desk-v2",
+  "version": "2.0.0",
+  "description": "Institutional Equity Research with Real NSE/BSE Data",
+  "dependencies": {
+    "yahoo-finance2": "^2.11.3",
+    "node-fetch": "^2.7.0"
+  }
+}
