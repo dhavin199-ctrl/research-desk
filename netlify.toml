@@ -1,14 +1,9 @@
 [build]
-  publish = "public"
-  functions = "netlify/functions"
+  base = "research-desk-v2"
+  publish = "research-desk-v2/public"
+  functions = "research-desk-v2/netlify/functions"
   command = "npm install"
 
 [functions]
   node_bundler = "esbuild"
   external_node_modules = ["yahoo-finance2"]
-
-[[headers]]
-  for = "/*"
-  [headers.values]
-    X-Frame-Options = "DENY"
-    X-Content-Type-Options = "nosniff"
